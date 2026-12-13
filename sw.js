@@ -1,9 +1,9 @@
-const CACHE = 'yasmeen-students-v2';
+const CACHE = 'yasmeen-students-v3';
 const ASSETS = [
   './',
   './index.html',
   './2-style.css',
-  './3-ys-app-v2.js',
+  './6-ys-app-v3.js',
   './manifest.webmanifest',
   './7-cairo-arabic.woff2',
   './8-cairo-latin.woff2',
